@@ -25,6 +25,8 @@ app.get('/',(req,res)=>{
 
 connectDB();
 
-app.listen(5001,()=>{
-    console.log("app is listening on port {5001}")
-})
+const PORT = process.env.PORT || 5001;
+
+app.listen(PORT, () => {
+    console.log(`App is listening on port ${PORT}`);
+});

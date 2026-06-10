@@ -15,7 +15,7 @@ export default function Home(){
   useEffect(() => {
     loadProducts();
   }, [search, category]);
-
+ 
   
    const addToCart = async (productId) => {
     const userId = localStorage.getItem("userId");
@@ -34,6 +34,8 @@ export default function Home(){
     localStorage.setItem("cartCount", total);
     window.dispatchEvent(new Event("cartUpdated"));
   };
+
+ 
 
   return(
      <div className="p-6">

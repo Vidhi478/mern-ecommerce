@@ -23,6 +23,13 @@ app.get('/',(req,res)=>{
     res.send("App is listening 😉");
 })
 
+
+app.get("/products", async (req, res) => {
+  const products = await Product.find()
+  res.json(products)
+})
+
+
 connectDB();
 
 const PORT = process.env.PORT || 5001;

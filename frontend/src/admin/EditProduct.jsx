@@ -5,7 +5,7 @@ import { Navigate } from "react-router";
 
 export default function EditProduct() {
 
-  const adminEmail = "vidhisoni597@gmail.com";
+const adminEmail = "vidhisoni597@gmail.com";
 
 const currentUser = localStorage.getItem("userEmail");
 
@@ -25,7 +25,7 @@ if(currentUser !== adminEmail){
     stock: "",
   });
 
-    const allowedFields = ["title", "price", "description", "category", "image", "stock"];
+  const allowedFields = ["title", "price", "description", "category", "image", "stock"];
 
   const loadProduct = async () => {
     const res = await api.get("/products");

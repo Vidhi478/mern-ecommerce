@@ -13,8 +13,6 @@ import Checkout from "./pages/Checkout";
 import OrderSuccess from "./pages/OrderSuccess";
 
  
-
-
 function Layout() {
   return (
     <>

@@ -1,1 +1,1 @@
-LIVE=[mern-ecommerce-eta-pied.vercel.app]
+LIVE= https://mern-ecommerce-eta-pied.vercel.app/
